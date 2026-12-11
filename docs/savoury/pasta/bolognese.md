@@ -1,6 +1,6 @@
 ---
 title: Bolognaise
-tags: ["italian", "beef", "sauce"]
+tags: ["italian", "pasta", "beef", "sauce"]
 ---
 
 -   1 ou 2 oignons

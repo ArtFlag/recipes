@@ -1,6 +1,6 @@
 ---
 title: Lasagnes
-tags: ["italian", "beef", "casserole"]
+tags: ["italian", "pasta", "beef", "casserole"]
 ---
 
 -   1 oignon
