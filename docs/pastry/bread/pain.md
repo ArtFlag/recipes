@@ -175,6 +175,34 @@ Pour faire un levain, voir [Levain](levain.md).
     <td>
     </td>
   </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>
+          Bread flour (11-12%): 400g
+        </li>
+        <li>
+          Whole-wheat: 100g
+        </li>
+      </ul>
+    </td>
+    <td>90g</td>
+    <td>335g (67%)</td>
+    <td>11g</td>
+    <td>
+      <ul>
+        <li>
+          Roasted beet puree: 28g (or 42g beet juice)
+        </li>
+        <li>
+          Roasted beets (cubed, lamination): 28g
+        </li>
+        <li>
+          Feta / Dry goat cheese (lamination): 28g
+        </li>
+      </ul>
+    </td>
+  </tr>
 </tbody>
 </table>
 
@@ -266,3 +294,4 @@ A la cocotte:
 - [Video en francais](https://www.youtube.com/watch?v=PX4HDv98tH8)
 - [Video 1](https://www.youtube.com/watch?v=KkulM98briI)
 - [Video 2](https://www.youtube.com/watch?v=BJEHsvW2J6M)
+- [Beetroot & Feta Sourdough](https://www.youtube.com/watch?v=7Xqe3BCi4H4)
