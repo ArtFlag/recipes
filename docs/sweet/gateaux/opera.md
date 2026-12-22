@@ -86,90 +86,117 @@ Ingrédients supplémentaires
 
 ---
 
-## Classic Opéra (Pâte à Bombe Buttercream)
-
-A classic patisserie version sized for a 20 cm × 20 cm square cake (6–8 servings), using a sweetened espresso soaking syrup, a rich pâte à bombe coffee buttercream, dark chocolate ganache, and a thin chocolate-oil glaze that slices cleanly.
+## Classic Opéra
 
 ### Ingredients
 
-**Biscuit Joconde (yields two 30 × 40 cm sheets, cut into three 20 × 20 cm squares):**
-- Whole eggs: 4 (200 g)
-- Almond flour: 150 g
-- Icing sugar: 150 g
-- All-purpose flour: 40 g
-- Egg whites: 4 (130 g)
-- Granulated sugar: 25 g
-- Unsalted butter (melted and cooled): 30 g
+**Joconde Sponge:**
 
-**Coffee soaking syrup:**
-- Water: 100 ml
-- Granulated sugar: 65 g
-- Strong espresso: 100 ml
-- Instant espresso powder: 1 tsp (optional, for deeper coffee flavor)
-- Dark rum or coffee liqueur: 1 tbsp (optional)
+- Almond flour: 100 g
+- Powdered sugar: 100 g
+- All-purpose flour: 35 g
+- Medium eggs: 3 (130 g)
+- Vanilla extract: 1 tsp
+- Egg whites: 3 (100 g)
+- Granulated sugar (for egg whites): 50 g
+- Unsalted butter (melted): 20 g
+- Almond extract: a few drops (optional)
 
-**Coffee buttercream (pâte à bombe):**
-- Egg yolks: 3 (60 g)
-- Granulated sugar: 120 g
-- Water: 40 ml
-- Unsalted butter (softened): 200 g
-- Strong espresso (cooled) or coffee extract: 2 tbsp
-- Fine salt: 1 pinch
+**Coffee Syrup:**
 
-**Dark chocolate ganache:**
-- Dark chocolate (66–70% cocoa, finely chopped): 150 g
-- Heavy cream (35% fat): 150 ml
-- Unsalted butter (softened): 25 g
-- Fine salt: 1 pinch
+- Hot water: 125 g
+- Granulated sugar: 45 g
+- Instant coffee: 7 g
 
-**Chablon and glaze:**
-- Dark chocolate (66–70%, for bottom chablon): 50 g
-- Dark chocolate (66–70%, for top glaze): 120 g
-- Neutral oil (grapeseed or sunflower): 25 g
+**Coffee Buttercream:**
+
+- Egg yolks: 3 (about 60 g)
+- Granulated sugar: 70 g
+- Whole milk: 110 g
+- Unsalted butter (softened): 180 g
+- Instant coffee: 7 g
+- Hot water: 10 g
+
+**Dark Chocolate Coating:**
+
+- Dark chocolate: 50 g
+- Vegetable oil: 7 g
+
+**Ganache:**
+
+- Dark chocolate (60%): 100 g
+- Heavy cream: 75 g
+- Butter: 25 g
+
+**Chocolate Glaze:**
+
+- Dark chocolate (56%): 50 g
+- Milk chocolate: 170 g
+- Vegetable oil: 30 g
+
+### Notes
+
+- **Pan:** 30 × 40 cm (12 × 16 in) lined baking sheet
+- **Oven temperature:** 170°C (340°F)
+- **Baking time:** About 15 minutes
+- **Final glaze temperature:** 30°C (86°F)
+- **Assembly:** Layer cake with syrup, buttercream, ganache, and glaze
 
 ### Method
 
-#### 1. Biscuit Joconde
+#### Biscuit Joconde
 
-1. Line two 30 × 40 cm baking trays with parchment paper or silicone mats.
-1. In a stand mixer with the whisk attachment, whip the whole eggs, almond flour, and icing sugar on high speed for 5–6 minutes until pale, thick, and ribbon-like.
-1. Gently fold in the sifted all-purpose flour with a spatula.
-1. In a separate clean bowl, whip the egg whites until frothy, then gradually add the granulated sugar and whip to glossy medium-stiff peaks.
-1. Fold the meringue into the almond batter in two additions.
-1. Stir a scoop of the batter into the cooled melted butter, then gently fold that back into the main batter until just combined.
-1. Divide evenly between the two prepared trays and spread into a thin, even layer (~4 mm thick) with an offset spatula.
-1. Bake one tray at a time: <BakingStep temp="200" time="7–8 minutes" fan preheat /> until lightly golden and springy to the touch.
-1. Slide the parchment onto a cooling rack immediately so the sponge does not dry out. Once cool, cut three neat 20 × 20 cm squares (you can piece together the third square from the two leftover half-strips and use it as the middle layer).
+1. Line a 30 × 40 cm baking pan with parchment paper.
+1. In a bowl, mix together the powdered sugar (100 g), almond flour (100 g), and all-purpose flour (35 g).
+1. In a separate bowl, whisk the 3 medium whole eggs (130 g) with the vanilla extract (1 tsp) and a few drops of almond extract, if using.
+1. Add the dry ingredients to the egg mixture and mix loosely until combined.
+1. In a clean bowl, whip the 3 egg whites (100 g) to stiff peaks, gradually adding the granulated sugar (50 g) in 3 stages.
+1. Add one-third of the whipped egg whites to the batter and carefully whisk until smooth.
+1. Pour the batter into the remaining egg whites and gently fold or whisk until fully combined.
+1. Stir a small amount of the batter into the melted butter (20 g) to temper it, then add it back to the rest of the batter and combine gently.
+1. Pour the batter into the prepared pan, spread it evenly, and bake: <BakingStep temp="170" time="15 minutes" preheat />
 
-#### 2. Coffee Soaking Syrup
+#### Coffee Syrup
 
-1. Bring the water and granulated sugar to a boil in a small saucepan until the sugar dissolves completely.
-1. Remove from the heat and stir in the espresso, instant espresso powder (if using), and rum or coffee liqueur (if using). Let cool completely.
+1. Stir the boiling water (125 g), instant coffee (7 g), and granulated sugar (45 g) together until completely dissolved, then let cool.
 
-#### 3. Coffee Buttercream (Pâte à Bombe)
+#### Dark Chocolate Ganache
 
-1. Place the egg yolks in the bowl of a stand mixer fitted with the whisk attachment.
-1. Combine the granulated sugar and water in a small saucepan and heat over medium heat without stirring until the syrup reaches 118°C.
-1. Start whisking the yolks on medium speed and slowly pour the hot syrup down the inside wall of the bowl (avoiding the whisk).
-1. Increase speed to high and whip until the mixture is thick, pale, and cooled to room temperature (~25–28°C).
-1. Switch to medium speed and add the softened butter a few cubes at a time, waiting for each addition to incorporate. Continue whipping until light and silky.
-1. Mix in the cooled espresso (or coffee extract) and pinch of salt. If the buttercream looks curdled, briefly warm the outside of the bowl with a hairdryer or warm towel while whipping until smooth. Keep at cool room temperature until assembly.
+1. Melt the dark chocolate (100 g), heavy cream (75 g), and butter (25 g) together over simmering water, stirring until smooth.
+1. Refrigerate for 30 minutes to firm up slightly.
 
-#### 4. Dark Chocolate Ganache
+#### Dark Chocolate Coating
 
-1. Place the finely chopped dark chocolate and salt in a heatproof bowl.
-1. Bring the heavy cream to a simmer and pour it over the chocolate. Let sit for 1 minute, then stir gently from the center outward with a spatula until smooth and glossy.
-1. Once cooled to around 35–40°C, stir in the softened butter until fully emulsified. Let cool at room temperature until spreadable (consistency of soft Nutella).
+1. Melt the dark chocolate (50 g) and stir in the vegetable oil (7 g) until smooth.
+1. Cut the biscuit in half lengthwise, then cut each half perpendicularly into thirds (6 pieces in total).
+1. Place two cake pieces side by side on a sheet of parchment paper and spread a thin layer of the dark chocolate coating over them.
+1. Chill in the refrigerator for 30 minutes until fully set.
 
-#### 5. Assembly and Glaze
+#### Coffee French Buttercream
 
-1. **Chablon:** Melt the 50 g dark chocolate and spread a paper-thin layer over one side of the first 20 × 20 cm biscuit square. Chill for 10–15 minutes until set, then flip it chocolate-side down onto a cake board (or inside a 20 × 20 cm cake frame).
-1. Brush the first biscuit generously with a third of the coffee syrup.
-1. Spread half of the coffee buttercream in a smooth, even layer over the biscuit. Chill for 15 minutes to firm up slightly.
-1. Place the second biscuit square on top (use the pieced-together square here if applicable), press lightly, and brush with another third of the coffee syrup.
-1. Spread all of the chocolate ganache evenly over the second biscuit. Chill for 15–20 minutes until set.
-1. Place the third biscuit square on top, press gently to level, and brush with the remaining coffee syrup.
-1. Spread the remaining coffee buttercream on top and smooth it perfectly flat with an offset spatula. Refrigerate for at least 2 hours (or freeze for 30 minutes) so the top is very firm before glazing.
-1. **Glaze:** Melt the 120 g dark chocolate gently over a bain-marie, then stir in the neutral oil until completely smooth. Let cool to 32–35°C.
-1. Pour the glaze over the chilled cake and tilt or smooth quickly in one or two strokes with an offset spatula to get an even, glossy coat. Refrigerate for at least 1 hour to set.
-1. Using a long, sharp knife dipped in hot water and wiped dry between every cut, trim ~5 mm off all four edges to reveal clean, sharp layers. Serve slightly chilled or after 15 minutes at room temperature.
+1. Mix the boiling water (10 g) and instant coffee (7 g) until dissolved, then set aside.
+1. In a separate bowl, whisk the 3 egg yolks (60 g) and granulated sugar (70 g) together, then whisk in the whole milk (110 g).
+1. Cook over low heat, stirring constantly, until the mixture reaches 85°C.
+1. Let cool to 30°C at room temperature.
+1. Beat the softened butter (180 g) with a mixer until smooth.
+1. Gradually add the cooled custard mixture to the butter in two or three additions, beating with a mixer until smooth after each addition.
+1. Add the dissolved instant coffee mixture and mix until smooth.
+
+#### Assembly
+
+1. Flip the chocolate-coated bottom layer onto a sheet of parchment paper (chocolate side down).
+1. Brush the biscuit with coffee syrup to moisten it.
+1. Spread a layer of coffee buttercream evenly over the biscuit.
+1. Place the second biscuit layer on top, brush with coffee syrup, and spread a layer of ganache over it.
+1. Place the final biscuit layer on top, brush with coffee syrup, and cover with a smooth layer of coffee buttercream.
+1. Refrigerate until firm.
+
+#### Chocolate Glaze
+
+1. Melt the dark chocolate (50 g) and milk chocolate (170 g) together, stirring until smooth.
+1. Stir in the vegetable oil (30 g) until fully combined.
+1. Let cool until the glaze reaches 35°C.
+1. Pour the glaze over the chilled cake and gently tilt it to coat the top evenly.
+1. Refrigerate for 1 hour until the glaze is set.
+
+<YouTube id="y21M7ggGFUI" />
