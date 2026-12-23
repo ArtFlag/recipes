@@ -114,8 +114,9 @@ Ingrédients supplémentaires
 - Granulated sugar: 70 g
 - Whole milk: 110 g
 - Unsalted butter (softened): 180 g
-- Instant coffee: 7 g
-- Hot water: 10 g
+- Coffee flavoring (choose one):
+  - Instant coffee: 7 g + hot water: 10 g
+  - Coffee extract (e.g., Trablit): 1–1.5 tbsp (15–20 g, to taste)
 
 **Dark Chocolate Coating:**
 
@@ -174,13 +175,13 @@ Ingrédients supplémentaires
 
 #### Coffee French Buttercream
 
-1. Mix the boiling water (10 g) and instant coffee (7 g) until dissolved, then set aside.
+1. If using instant coffee, mix the boiling water (10 g) and instant coffee (7 g) until dissolved, then set aside to cool. (Skip this step if using coffee extract—do not add the water.)
 1. In a separate bowl, whisk the 3 egg yolks (60 g) and granulated sugar (70 g) together, then whisk in the whole milk (110 g).
 1. Cook over low heat, stirring constantly, until the mixture reaches 85°C.
 1. Let cool to 30°C at room temperature.
 1. Beat the softened butter (180 g) with a mixer until smooth.
 1. Gradually add the cooled custard mixture to the butter in two or three additions, beating with a mixer until smooth after each addition.
-1. Add the dissolved instant coffee mixture and mix until smooth.
+1. Add the dissolved instant coffee mixture, or the coffee extract (start with 1 tbsp / 15 g and adjust to taste), and mix until smooth.
 
 #### Assembly
 
