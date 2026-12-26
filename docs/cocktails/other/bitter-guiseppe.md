@@ -1,6 +1,6 @@
 ---
 title: Bitter giuseppe
-tags: cocktail, bitter, vermouth, cynar, lemon
+tags: ["cocktail", "bitter", "vermouth", "cynar", "lemon"]
 ---
 
 - 2 oz. (60 ml) Cynar

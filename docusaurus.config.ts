@@ -205,6 +205,7 @@ const config: Config = {
     ],
   ],
   markdown: {
+    format: 'mdx',
     // https://docusaurus.io/docs/migration/v3#using-the-mdx-extension
     mdx1Compat: {
       comments: false,
