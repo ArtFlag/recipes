@@ -10,10 +10,10 @@ export interface RecentRecipe {
 }
 
 const RECIPE_DIRS = [
-  'docs/pastry',
+  'docs/baking',
   'docs/sweet',
   'docs/savoury',
-  'docs/cocktails',
+  'docs/drinks',
 ]
 
 const MAX_RECIPES = 6
@@ -38,27 +38,68 @@ function fallbackTitleFromId(id: string): string {
     .replace(/^\w/, (c) => c.toUpperCase())
 }
 
+function listRecipeFiles(siteDir: string): string[] {
+  const files: string[] = []
+  const walk = (dir: string) => {
+    if (!fs.existsSync(dir)) {
+      return
+    }
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name)
+      if (entry.isDirectory()) {
+        walk(full)
+      } else if (entry.isFile() && /\.mdx?$/.test(entry.name)) {
+        files.push(path.relative(siteDir, full).split(path.sep).join('/'))
+      }
+    }
+  }
+  for (const relDir of RECIPE_DIRS) {
+    walk(path.join(siteDir, relDir))
+  }
+  return files
+}
+
 function getRecentRecipes(siteDir: string, limit: number): RecentRecipe[] {
+  // Map historical path -> current path on disk so renames preserve original add dates.
+  const tracked = new Map<string, string>()
+  for (const relPath of listRecipeFiles(siteDir)) {
+    tracked.set(relPath, relPath)
+  }
+
+  // Account for any staged renames not yet committed.
+  try {
+    const staged = execFileSync(
+      'git',
+      ['diff', '--cached', '-M', '--name-status', '--', 'docs'],
+      { cwd: siteDir, encoding: 'utf8' }
+    )
+    for (const rawLine of staged.split(/\r?\n/)) {
+      const parts = rawLine.trim().split('\t')
+      if (parts[0]?.startsWith('R') && parts.length === 3) {
+        const [, oldPath, newPath] = parts
+        const current = tracked.get(newPath)
+        if (current) {
+          tracked.delete(newPath)
+          tracked.set(oldPath, current)
+        }
+      }
+    }
+  } catch {
+    // Ignore if git index diff is unavailable.
+  }
+
   let output = ''
   try {
     output = execFileSync(
       'git',
-      [
-        'log',
-        '--diff-filter=A',
-        '--name-only',
-        '--format=COMMIT:%cI',
-        '--',
-        ...RECIPE_DIRS,
-      ],
-      { cwd: siteDir, encoding: 'utf8' }
+      ['log', '-M', '--name-status', '--format=COMMIT:%cI', '--', 'docs'],
+      { cwd: siteDir, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 }
     )
   } catch {
     return []
   }
 
-  const seen = new Set<string>()
-  const recipes: RecentRecipe[] = []
+  const addedDates = new Map<string, string>()
   let currentDate = ''
 
   for (const rawLine of output.split(/\r?\n/)) {
@@ -70,31 +111,43 @@ function getRecentRecipes(siteDir: string, limit: number): RecentRecipe[] {
       currentDate = line.slice('COMMIT:'.length)
       continue
     }
-    if (!/\.mdx?$/.test(line) || seen.has(line)) {
+
+    const parts = line.split('\t')
+    const status = parts[0]
+    if (!status) {
       continue
     }
 
-    const fullPath = path.join(siteDir, line)
-    if (!fs.existsSync(fullPath)) {
-      continue
-    }
-
-    seen.add(line)
-    const id = line.replace(/^docs\//, '').replace(/\.mdx?$/, '')
-    const title = parseFrontmatterTitle(fullPath) ?? fallbackTitleFromId(id)
-
-    recipes.push({
-      id,
-      title,
-      date: currentDate,
-    })
-
-    if (recipes.length >= limit) {
-      break
+    if (status.startsWith('R') && parts.length === 3) {
+      const [, oldPath, newPath] = parts
+      const current = tracked.get(newPath)
+      if (current) {
+        tracked.delete(newPath)
+        tracked.set(oldPath, current)
+      }
+    } else if (status === 'A' && parts.length === 2) {
+      const filePath = parts[1]
+      const current = tracked.get(filePath)
+      if (current) {
+        addedDates.set(current, currentDate)
+        tracked.delete(filePath)
+        if (tracked.size === 0) {
+          break
+        }
+      }
     }
   }
 
-  return recipes
+  const sorted = [...addedDates.entries()]
+    .sort(([, dateA], [, dateB]) => dateB.localeCompare(dateA))
+    .slice(0, limit)
+
+  return sorted.map(([relPath, date]) => {
+    const fullPath = path.join(siteDir, relPath)
+    const id = relPath.replace(/^docs\//, '').replace(/\.mdx?$/, '')
+    const title = parseFrontmatterTitle(fullPath) ?? fallbackTitleFromId(id)
+    return { id, title, date }
+  })
 }
 
 export default function recentRecipesPlugin(
