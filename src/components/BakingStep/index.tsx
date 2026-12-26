@@ -1,7 +1,7 @@
 import React from 'react'
-import FanUrl from '@site/static/img/fan.png'
-import ThermometerUrl from '@site/static/img/thermometer.png'
-import ClockUrl from '@site/static/img/clock.png'
+import FanUrl from '@site/static/img/ui/fan.png'
+import ThermometerUrl from '@site/static/img/ui/thermometer.png'
+import ClockUrl from '@site/static/img/ui/clock.png'
 import styles from './styles.module.css'
 
 export default function BakingStep({

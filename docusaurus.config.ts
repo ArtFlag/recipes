@@ -1,12 +1,14 @@
 import type { Config } from '@docusaurus/types'
 import type * as Preset from '@docusaurus/preset-classic'
+import type { Options as RedirectsOptions } from '@docusaurus/plugin-client-redirects'
 import recentRecipesPlugin from './src/plugins/recent-recipes'
+import redirects from './src/redirects'
 
 const config: Config = {
   title: 'Recipes',
   tagline: '',
   url: 'https://artflag.github.io',
-  baseUrl: 'recipes/',
+  baseUrl: '/recipes/',
   onBrokenLinks: 'throw',
   favicon: '/favicon-32x32.png',
   organizationName: 'artflag',
@@ -17,13 +19,13 @@ const config: Config = {
       title: 'Recipes',
       logo: {
         alt: 'Logo',
-        src: 'img/logo.png',
+        src: 'img/ui/logo.png',
       },
       items: [
         {
-          label: 'Bread',
+          label: 'Baking',
           position: 'left',
-          to: '/pastry',
+          to: '/baking',
         },
         {
           label: 'Sweet',
@@ -36,9 +38,14 @@ const config: Config = {
           to: '/savoury',
         },
         {
-          label: 'Cocktails',
+          label: 'Drinks',
           position: 'left',
-          to: '/cocktails',
+          to: '/drinks',
+        },
+        {
+          label: 'Guides',
+          position: 'left',
+          to: '/guides',
         },
         {
           label: 'Tags',
@@ -51,89 +58,73 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'General',
+          title: 'Guides',
+          items: [
+            {
+              label: 'Oven stuff',
+              to: '/guides/oven',
+            },
+            {
+              label: 'Temperatures',
+              to: '/guides/temperatures',
+            },
+            {
+              label: 'Meats',
+              to: '/guides/meats',
+            },
+            {
+              label: 'Beef cuts',
+              to: '/guides/beef-cuts',
+            },
+            {
+              label: 'Grill',
+              to: '/guides/grill',
+            },
+            {
+              label: 'Household',
+              to: '/guides/household',
+            },
+            {
+              label: 'Notes',
+              to: '/guides/notes',
+            },
+          ],
+        },
+        {
+          title: 'Browse',
+          items: [
+            {
+              label: 'Baking',
+              to: '/baking',
+            },
+            {
+              label: 'Sweet',
+              to: '/sweet',
+            },
+            {
+              label: 'Savoury',
+              to: '/savoury',
+            },
+            {
+              label: 'Drinks',
+              to: '/drinks',
+            },
+            {
+              label: 'Sauces compendium',
+              to: '/savoury/basics/sauces',
+            },
+            {
+              label: 'All tags',
+              to: '/tags',
+            },
+          ],
+        },
+        {
+          title: 'Project',
           items: [
             {
               label: 'GitHub',
               href: 'https://github.com/artflag/recipes',
-            },
-            {
-              label: 'Oven stuff',
-              href: '/recipes/oven',
-            },
-            {
-              label: 'Temperatures',
-              href: '/recipes/temperatures',
-            },
-            {
-              label: 'Notes',
-              href: '/recipes/notes',
-            },
-            {
-              label: 'Household',
-              href: '/recipes/household',
-            },
-            {
-              label: 'Sauces',
-              href: '/recipes/sauces',
-            },
-            {
-              label: 'Grill',
-              href: '/recipes/grill',
-            },
-            {
-              label: 'Meats',
-              href: '/recipes/meats',
-            },
-            {
-              label: 'Beef cuts',
-              href: '/recipes/beef-cuts',
-            },
-          ],
-        },
-        {
-          title: 'Sweet',
-          items: [
-            {
-              label: 'Pâtes',
-              href: '/recipes/category/p%C3%A2tes',
-            },
-            {
-              label: 'Biscuits',
-              href: '/recipes/category/biscuits',
-            },
-            {
-              label: 'Tartes',
-              href: '/recipes/category/tartes',
-            },
-            {
-              label: 'Gâteaux',
-              href: '/recipes/category/g%C3%A2teaux',
-            },
-            {
-              label: 'Autres',
-              href: '/recipes/category/autres',
-            },
-          ],
-        },
-        {
-          title: 'Savoury',
-          items: [
-            {
-              label: 'Stocks',
-              href: '/recipes/category/stocks',
-            },
-            {
-              label: 'Indian',
-              href: '/recipes/category/indian',
-            },
-            {
-              label: 'Soups',
-              href: '/recipes/category/soups',
-            },
-            {
-              label: 'Autres',
-              href: '/recipes/category/other',
             },
           ],
         },
@@ -147,7 +138,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: require.resolve('./sidebars.ts'),
-          editUrl: 'https://github.com/artflag/recipes/edit/master/',
+          editUrl: 'https://github.com/artflag/recipes/edit/main/',
           routeBasePath: '',
         },
         theme: {
@@ -184,6 +175,12 @@ const config: Config = {
   ],
   plugins: [
     recentRecipesPlugin,
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects,
+      } satisfies RedirectsOptions,
+    ],
     [
       '@cmfcmf/docusaurus-search-local',
       {
