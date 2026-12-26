@@ -52,6 +52,35 @@ title: Meats
 1. Cook for another 3-4 minutes while basting, until the internal temperature at the thickest part registers 68°C-71°C (155°F-160°F).
 1. Transfer the chicken to a cutting board and rest for 5 minutes before slicing against the grain to keep them tender and juicy.
 
+### Reheating Chicken
+
+The key to reheating chicken without drying it out or turning it rubbery is **gentle heat + moisture**, followed by a brief dry finish if you want crispy skin.
+
+#### Skillet Steam-and-Crisp (Best for sliced breast or individual pieces)
+
+- Cooked chicken: leftover pieces or slices
+- Chicken stock (or water): 2-3 tbsp
+- Butter (or olive oil): 1 tbsp (15g)
+- Garlic or fresh herbs (optional): 1 clove smashed, 1 sprig thyme
+- Lemon juice (optional): a few drops
+
+1. Let the chicken sit at room temperature for 15-20 minutes so it warms evenly without overcooking the exterior.
+1. Place a skillet over medium-low heat and add the butter (or oil) and optional garlic/herbs.
+1. Add the chicken and pour in the chicken stock. Cover tightly with a lid to gently steam-warm the meat for 3-5 minutes (flipping once halfway) until just heated through (~65°C-74°C / 150°F-165°F).
+1. Remove the lid. If the chicken has skin, place it skin-side down for 1-2 minutes over medium heat as the liquid reduces into a light glaze and the skin crisps back up.
+1. Finish with a few drops of lemon juice and a pinch of flaky salt to refresh the flavor.
+
+#### Low Oven (Best for bone-in pieces or leftover roast chicken)
+
+1. Let the chicken sit at room temperature for 15-20 minutes.
+1. Place in a baking dish with 2-3 tbsp of chicken stock (or water) and dot the chicken with a little butter or olive oil.
+1. Cover tightly with foil or a lid and warm in a preheated oven at 150°C (300°F) for 15-25 minutes (depending on size) until heated through.
+1. For crispy skin, uncover and finish under the broiler/grill (or at 220°C / 425°F) for 3-5 minutes, watching closely.
+
+:::tip
+Avoid microwaving chicken on full power, which heats unevenly and makes breast meat stringy and rubbery. If a microwave is your only option, add a splash of stock, cover with a damp paper towel, and heat at **50% power** in 30-45 second intervals.
+:::
+
 ## Duck
 
 ### Pan-Seared Duck Breast
