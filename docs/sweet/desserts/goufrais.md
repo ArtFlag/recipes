@@ -11,7 +11,7 @@ Yields ~25–30 pieces (20 min prep, 2–3 hours chill). Requires mini silicone 
 
 - Dark chocolate (50–60% cocoa, finely chopped): 120 g
 - Milk chocolate (finely chopped): 80 g
-- Refined, odorless coconut oil or coconut fat (e.g., Palmin—do not use virgin coconut oil): 90–100 g
+- Refined, odorless coconut oil or coconut fat (e.g., Palmin—do not use virgin coconut oil): 85 g
 - Unsweetened, fat-reduced cocoa powder (sifted): 15 g (2 tbsp), plus extra for dusting
 - Sweet whey powder or whole milk powder (finely sifted): 15 g (2 tbsp, optional, for a creamier finish)
 - Vanilla bean powder: 1/4 tsp (or 1/2 tsp pure vanilla extract; dry vanilla avoids any risk of seizing)
