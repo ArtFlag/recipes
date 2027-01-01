@@ -18,6 +18,10 @@ Yields about 20 to 24 truffles, serving 6 at 3 to 4 truffles per plate (20 min p
 - Fine sea salt: 1 pinch
 - Unsweetened cocoa powder (sifted): 30 g (about 4 tbsp), for dusting
 
+**Recommended chocolates:**
+- **Callebaut Recipe N° 70-30-38 (70.5% dark callets):** Belgian pastry couverture with high cocoa butter for a glossy ganache emulsion (dairy-free recipe; check label for trace warnings if cooking for severe allergies).
+- **Tony's Chocolonely 70% Dark:** Widely available Belgian-made supermarket bar with a dairy-free recipe and a clean, bittersweet cocoa profile that balances coconut cream and berries.
+
 #### Berries and plating
 
 - Fresh mixed berries (raspberries, blackberries, blueberries, or sliced strawberries): 250 g
@@ -47,13 +51,25 @@ Follow steps 1 to 3 as above. Let the ganache cool to about 35 °C (warm to the 
 
 ### White miso variation
 
-For a savory-sweet petit four built on the same dark chocolate and coconut cream base (works with either the vegan coconut oil version or the non-vegan butter swap):
+A classic dairy ganache truffle with no coconut flavor, served solo as a petit four (skip the fresh berries). Uses the same 200 g Belgian dark chocolate (60 to 70% cocoa) for about 20 to 24 truffles:
 
-- Omit the pinch of fine sea salt in step 1 and skip the fresh berries.
-- Add **white miso (shiro miso): 15 to 20 g (about 1 tbsp)**.
-- Optional for plating: **toasted white or black sesame seeds: 1 tbsp**.
+- Belgian dark chocolate (60 to 70% cocoa, finely chopped): 200 g
+- Heavy cream (at least 30% fat): 120 g
+- Unsalted butter (softened and cubed): 30 g
+- White miso (shiro miso): 15 to 20 g (about 1 tbsp)
+- Pure vanilla extract: 1/2 tsp
+- Unsweetened cocoa powder (sifted): 30 g (about 4 tbsp), for dusting
+- Flaky sea salt: a very light pinch, to finish
+- Toasted white or black sesame seeds: 1 tbsp (optional, for plating)
 
-In step 2, remove the warm coconut cream from the heat and whisk in the white miso until completely dissolved (pass through a fine-mesh sieve if your miso has coarse bits). Pour the miso-infused cream over the chopped chocolate and continue from step 3, chilling and rolling as usual. Dust in sifted unsweetened cocoa powder and serve solo, finished with a very light pinch of flaky sea salt on top for crunch and optional toasted sesame seeds on the plate.
+**Recommended chocolates:**
+- **Valrhona Caraïbe 66%:** Pastry couverture with roasted nut and warm wood notes that complement white miso without sharp fruit acidity.
+- **Lindt Excellence 70% Cocoa:** Easy-to-find supermarket bar with a smooth, roasted cocoa profile that lets the savory miso note come through cleanly.
+
+1. **Dissolve the miso:** Heat the heavy cream in a small saucepan over medium-low heat until steaming around the edges (do not boil). Remove from the heat and whisk in the white miso until completely dissolved. Pass through a fine-mesh sieve if your miso has coarse bits.
+1. **Emulsify the ganache:** Pour the warm miso cream over the finely chopped dark chocolate, let sit for 2 minutes, and stir slowly from the center outward until smooth.
+1. **Finish with butter:** Let the ganache cool to about 35 °C (warm to the touch, not hot), then stir in the soft butter and vanilla a few cubes at a time until glossy.
+1. **Chill, roll, and serve:** Press plastic wrap onto the surface and chill for 2 to 3 hours until firm. Scoop, roll, and dust in sifted cocoa powder as in step 6 above. Serve solo with a very light pinch of flaky sea salt on top for crunch and optional toasted sesame seeds on the plate.
 
 :::tip[Tips]
 
