@@ -1,6 +1,6 @@
 ---
 title: Belgian Chocolate-Coconut Truffles
-tags: ["belgian", "dessert", "chocolate", "vegan"]
+tags: ["belgian", "dessert", "chocolate", "vegan", "miso"]
 ---
 
 Inspired by the vegan, gluten-free *Chocolate Truffle* dessert at [Night Kitchen Berlin](https://www.nightkitchenberlin.com/food). Rich Belgian dark chocolate emulsifies with full-fat coconut cream into a dense, cocoa-dusted truffle that pairs with bright, citrus-scented fresh berries.
@@ -44,6 +44,16 @@ To make a richer, silkier dairy version while keeping the same chocolate-coconut
 - Use **unsalted butter (softened and cubed): 30 g** instead.
 
 Follow steps 1 to 3 as above. Let the ganache cool to about 35 °C (warm to the touch, not hot), then stir in the soft butter and vanilla a few cubes at a time until completely smooth and glossy. Continue from step 5.
+
+### White miso variation
+
+For a savory-sweet petit four built on the same dark chocolate and coconut cream base (works with either the vegan coconut oil version or the non-vegan butter swap):
+
+- Omit the pinch of fine sea salt in step 1 and skip the fresh berries.
+- Add **white miso (shiro miso): 15 to 20 g (about 1 tbsp)**.
+- Optional for plating: **toasted white or black sesame seeds: 1 tbsp**.
+
+In step 2, remove the warm coconut cream from the heat and whisk in the white miso until completely dissolved (pass through a fine-mesh sieve if your miso has coarse bits). Pour the miso-infused cream over the chopped chocolate and continue from step 3, chilling and rolling as usual. Dust in sifted unsweetened cocoa powder and serve solo, finished with a very light pinch of flaky sea salt on top for crunch and optional toasted sesame seeds on the plate.
 
 :::tip[Tips]
 
